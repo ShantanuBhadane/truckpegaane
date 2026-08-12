@@ -1,0 +1,1 @@
+Replace 01.mp3 through 59.mp3 with your own/licensed MP3 files. Keep the filenames exactly 01.mp3, 02.mp3 ... 59.mp3.
